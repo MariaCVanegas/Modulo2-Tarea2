@@ -53,8 +53,3 @@ class Order(BaseModel):
     total: float
     creado_en: datetime
     actualizado_en: datetime
-
-
-class OrderUpdate(BaseModel):
-    nombre_cliente: str | None = Field(default=None, max_length=100, examples=["Maria Vanegas"])
-    estado: OrderStatus | None = Field(default=None, examples=[OrderStatus.PAGADO])

@@ -102,16 +102,13 @@ El filtro por `cliente` es opcional y es exacto (distingue mayusculas).
 ### 6. Actualizar un pedido
 
 ```
-PATCH /pedidos/1
+PATCH /pedidos/1?estado=pagado
+PATCH /pedidos/1?nombre_cliente=Maria Vanegas
 ```
 
-```json
-{
-  "estado": "pagado"
-}
-```
+Los campos se envian como parametros de consulta (query), no en el body. Ambos son opcionales.
 
-Estados disponibles: `pendiente`, `pagado`, `enviado`, `entregado`, `cancelado`.
+Estados disponibles: `pendiente`, `pagado`, `enviado`, `entregado`, `cancelado`. En Swagger aparecen como lista desplegable.
 
 ### 7. Eliminar un pedido
 
